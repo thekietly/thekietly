@@ -2,7 +2,7 @@
 
 <a href="https://github.com/thekietly"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:EC4899&section=header&height=210&text=Kiet%20Ly&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Building%20practical%20AI%20products%20for%20small%20businesses&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kiet Ly"></a>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Hi%2C%20I'm%20Kiet%20%F0%9F%91%8B;I%20turn%20messy%20data%20into%20clear%20decisions;Shipping%20AI%20with%20guardrails%2C%20not%20guesswork;Currently%3A%20Deco%20T%E1%BA%BFt%2C%20for%20T%E1%BA%BFt%202027" alt="Hi, I&apos;m Kiet 👋 · I turn messy data into clear decisions · Shipping AI with guardrails, not guesswork · Currently: Deco Tết, for Tết 2027"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Hi%2C%20I'm%20Kiet%20%F0%9F%91%8B;I%20turn%20messy%20data%20into%20clear%20decisions;Shipping%20AI%20with%20guardrails%2C%20not%20guesswork;Currently%3A%20Engagement%20Tool%20for%20streamers" alt="Hi, I&apos;m Kiet 👋 · I turn messy data into clear decisions · Shipping AI with guardrails, not guesswork · Currently: Engagement Tool for streamers"></p>
 
 <p align="center">
   <a href="https://github.com/thekietly"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -14,10 +14,10 @@
 
 ```ts
 const kiet = {
-  building:   "Deco Tết, a virtual Tết house friends fill with wishes",       // 🔭
-  exploring:  "How far AI coding agents can go on a production-grade system", // 🤖
-  learning:   "Postgres RLS, LLM guardrails, privacy-first data pipelines",   // 🌱
-  askMeAbout: "AI product discovery, Next.js, TypeScript",                    // 💬
+  building:   "Engagement Tool, live polls and games for Vietnamese streamers", // 🔭
+  exploring:  "How far AI coding agents can go on a production-grade system",   // 🤖
+  learning:   "Postgres RLS, LLM guardrails, privacy-first data pipelines",     // 🌱
+  askMeAbout: "AI product discovery, Next.js, TypeScript",                      // 💬
 } as const;
 ```
 

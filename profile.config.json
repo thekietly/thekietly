@@ -1,6 +1,6 @@
 {
   "$schema": "./profile.config.schema.json",
-  "username": "kietly-web",
+  "username": "thekietly",
   "name": "Kiet Ly",
   "tagline": "Building practical AI products for small businesses",
   "theme": {
@@ -38,7 +38,7 @@
     "links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/kietly-web",
+        "url": "https://github.com/thekietly",
         "logo": "github",
         "color": "181717"
       },
@@ -121,8 +121,19 @@
       ]
     },
     {
-      "repo": "ai-learning",
-      "title": "AI Learning"
+      "repo": "engagement-tool",
+      "title": "Engagement Tool",
+      "description": "Free live-stream engagement for Vietnamese YouTubers and VTubers: chat commands like !vote and !join drive polls, mini-games and loyalty points on OBS overlays."
+    },
+    {
+      "repo": "project-kickoff-skill",
+      "title": "Project Kickoff (Claude Code skill)",
+      "description": "Starts a new project the right way: interviews you, derives the rules it must never break, and sets up governance docs, reviewer agents, project skills and CI guardrails from the first commit."
+    },
+    {
+      "repo": "venue-walkthrough",
+      "title": "Venue Walkthrough (stopped)",
+      "description": "Phone video to a walkable 3D venue to redesign before a refit: photogrammetry, a YOLOE clean room and movable Gaussian splats. Stopped when quality fell short; the README says why."
     }
   ],
   "stats": {
@@ -155,6 +166,6 @@
   },
   "footer": {
     "quote": "Every number is computed, never generated.",
-    "credit": "✨ Like this profile? The template is free for anyone to use: <a href=\"https://github.com/kietly-web/kietly-web/blob/main/SETUP.md\">grab it here</a> and let Claude make it yours."
+    "credit": "✨ Like this profile? The template is free for anyone to use: <a href=\"https://github.com/thekietly/thekietly/blob/main/SETUP.md\">grab it here</a> and let Claude make it yours."
   }
 }

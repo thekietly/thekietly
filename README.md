@@ -2,7 +2,7 @@
 
 <a href="https://github.com/thekietly"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:EC4899&section=header&height=210&text=Kiet%20Ly&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Building%20practical%20AI%20products%20for%20small%20businesses&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kiet Ly"></a>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Hi%2C%20I'm%20Kiet%20%F0%9F%91%8B;I%20turn%20messy%20data%20into%20clear%20decisions;Shipping%20AI%20with%20guardrails%2C%20not%20guesswork;Currently%3A%20Shopee%20Seller%20Advisor" alt="Hi, I&apos;m Kiet 👋 · I turn messy data into clear decisions · Shipping AI with guardrails, not guesswork · Currently: Shopee Seller Advisor"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Hi%2C%20I'm%20Kiet%20%F0%9F%91%8B;I%20turn%20messy%20data%20into%20clear%20decisions;Shipping%20AI%20with%20guardrails%2C%20not%20guesswork;Currently%3A%20Deco%20T%E1%BA%BFt%2C%20for%20T%E1%BA%BFt%202027" alt="Hi, I&apos;m Kiet 👋 · I turn messy data into clear decisions · Shipping AI with guardrails, not guesswork · Currently: Deco Tết, for Tết 2027"></p>
 
 <p align="center">
   <a href="https://github.com/thekietly"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -14,10 +14,10 @@
 
 ```ts
 const kiet = {
-  building:   "Shopee Seller Advisor, AI decisions for small Vietnamese sellers", // 🔭
-  exploring:  "How far AI coding agents can go on a production-grade system",     // 🤖
-  learning:   "Postgres RLS, LLM guardrails, privacy-first data pipelines",       // 🌱
-  askMeAbout: "AI product discovery, Next.js, TypeScript",                        // 💬
+  building:   "Deco Tết, a virtual Tết house friends fill with wishes",       // 🔭
+  exploring:  "How far AI coding agents can go on a production-grade system", // 🤖
+  learning:   "Postgres RLS, LLM guardrails, privacy-first data pipelines",   // 🌱
+  askMeAbout: "AI product discovery, Next.js, TypeScript",                    // 💬
 } as const;
 ```
 
@@ -29,17 +29,17 @@ const kiet = {
 
 ## 🚀 Featured work
 
-<a href="https://github.com/thekietly/seller-business-advisor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-seller-business-advisor-dark.svg"><img alt="Shopee Seller Advisor" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-seller-business-advisor-light.svg" width="100%"></picture></a>
+<a href="https://github.com/thekietly/engagement-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-engagement-tool-dark.svg"><img alt="Engagement Tool" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-engagement-tool-light.svg" width="100%"></picture></a>
 
-- **Rules first, LLM explains.** The engine computes every number; the model writes text with `{{placeholders}}`, and any stray digit in its output is rejected.
-- **Privacy by construction.** Seller Centre exports are parsed in the browser and buyer PII columns are dropped before anything is uploaded.
-- **Tenant isolation in Postgres.** Row-level security on every shop table, with a generated test suite that fails if a new table skips it.
-- **Built like it'll have real users.** 9 ADRs, Better Auth with 2FA and breached-password checks, a Postgres job queue, and compliance docs for Vietnam's AI law.
+- **Viewers never sign in.** They type `!vote 2` or `!join` in YouTube live chat; a single package is the only code that calls YouTube, and it only reads.
+- **Pure domain core.** Commands, polls, points and seasons live in a package with no I/O, so the rules are tested without YouTube or a database.
+- **Edge-first stack.** A Cloudflare Worker (Hono) runs the API, sign-in and live sessions; Postgres sits behind one package with row-level security context.
+- **Decisions written down.** 9 ADRs, a personal-data inventory, and runbooks for backups, rollback and incidents.
 
-<sub>[Source](https://github.com/thekietly/seller-business-advisor)</sub>
+<sub>[Source](https://github.com/thekietly/engagement-tool)</sub>
 
 <p align="center">
-  <a href="https://github.com/thekietly/engagement-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-engagement-tool-dark.svg"><img alt="Engagement Tool" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-engagement-tool-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/thekietly/seller-business-advisor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-seller-business-advisor-dark.svg"><img alt="Shopee Seller Advisor" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-seller-business-advisor-light.svg" width="49%"></picture></a>
   <a href="https://github.com/thekietly/project-kickoff-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-project-kickoff-skill-dark.svg"><img alt="Project Kickoff (Claude Code skill)" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-project-kickoff-skill-light.svg" width="49%"></picture></a>
   <a href="https://github.com/thekietly/venue-walkthrough"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thekietly/thekietly/output/project-venue-walkthrough-dark.svg"><img alt="Venue Walkthrough (stopped)" src="https://raw.githubusercontent.com/thekietly/thekietly/output/project-venue-walkthrough-light.svg" width="49%"></picture></a>
 </p>

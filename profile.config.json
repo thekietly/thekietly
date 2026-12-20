@@ -30,7 +30,7 @@
       "Hi, I'm Kiet 👋",
       "I turn messy data into clear decisions",
       "Shipping AI with guardrails, not guesswork",
-      "Currently: Shopee Seller Advisor"
+      "Currently: Deco Tết, for Tết 2027"
     ]
   },
   "badges": {
@@ -74,7 +74,7 @@
       {
         "emoji": "🔭",
         "key": "building",
-        "text": "Shopee Seller Advisor, AI decisions for small Vietnamese sellers"
+        "text": "Deco Tết, a virtual Tết house friends fill with wishes"
       },
       {
         "emoji": "🤖",
@@ -110,20 +110,20 @@
   },
   "projects": [
     {
-      "repo": "seller-business-advisor",
-      "title": "Shopee Seller Advisor",
-      "description": "AI decision assistant that turns a small Shopee seller's exported data and unit costs into at most 5 explained actions a week, then measures whether each one paid off.",
+      "repo": "engagement-tool",
+      "title": "Engagement Tool",
+      "description": "Free live-stream engagement for Vietnamese YouTubers and VTubers: chat commands like !vote and !join drive polls, mini-games and loyalty points on OBS overlays.",
       "highlights": [
-        "**Rules first, LLM explains.** The engine computes every number; the model writes text with `{{placeholders}}`, and any stray digit in its output is rejected.",
-        "**Privacy by construction.** Seller Centre exports are parsed in the browser and buyer PII columns are dropped before anything is uploaded.",
-        "**Tenant isolation in Postgres.** Row-level security on every shop table, with a generated test suite that fails if a new table skips it.",
-        "**Built like it'll have real users.** 9 ADRs, Better Auth with 2FA and breached-password checks, a Postgres job queue, and compliance docs for Vietnam's AI law."
+        "**Viewers never sign in.** They type `!vote 2` or `!join` in YouTube live chat; a single package is the only code that calls YouTube, and it only reads.",
+        "**Pure domain core.** Commands, polls, points and seasons live in a package with no I/O, so the rules are tested without YouTube or a database.",
+        "**Edge-first stack.** A Cloudflare Worker (Hono) runs the API, sign-in and live sessions; Postgres sits behind one package with row-level security context.",
+        "**Decisions written down.** 9 ADRs, a personal-data inventory, and runbooks for backups, rollback and incidents."
       ]
     },
     {
-      "repo": "engagement-tool",
-      "title": "Engagement Tool",
-      "description": "Free live-stream engagement for Vietnamese YouTubers and VTubers: chat commands like !vote and !join drive polls, mini-games and loyalty points on OBS overlays."
+      "repo": "seller-business-advisor",
+      "title": "Shopee Seller Advisor",
+      "description": "AI decision assistant for small Shopee sellers: true profit per product and up to 5 explained actions a week. Rules compute every number; the LLM only explains."
     },
     {
       "repo": "project-kickoff-skill",
